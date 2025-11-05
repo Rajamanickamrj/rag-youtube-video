@@ -1,0 +1,16 @@
+langchain>=0.2.11
+langchain-community>=0.2.11
+langchain-text-splitters>=0.2.2
+chromadb>=0.5.5
+youtube-transcript-api>=0.6.2
+sentence-transformers>=2.7.0
+transformers>=4.44.2
+accelerate>=0.34.2
+# CPU-only torch is fine for local inference; install a GPU build if you have CUDA
+torch>=2.3.0
+streamlit>=1.38.0
+tiktoken>=0.7.0
+pydantic>=2.9.2
+python-dotenv>=1.0.1
+llama-cpp-python>=0.2.90
+yt-dlp>=2025.1.1

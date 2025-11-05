@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# ChromaDB persistence
+.chroma/
+
+# Data
+/data/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
